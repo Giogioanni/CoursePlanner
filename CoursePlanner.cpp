@@ -143,7 +143,7 @@ void loadCourses(const string& filePath, BinarySearchTree* courseList) {
         aCourse.courseId = line.substr(0, pos); // Extract the course ID
         aCourse.courseName = line.substr(pos + 1); // Include the comma
 
-        // Check if there are prerequisites: this was the most frustrating part of the assignment for me
+        // Check if there are prerequisites
         size_t preReqPos = line.find(',', pos + 1); // Find the next comma
         if (preReqPos != string::npos) { // If there is a comma, there are prerequisites
             string preReqSubstring = line.substr(preReqPos + 1); // Extract the prerequisites
@@ -171,7 +171,7 @@ void convertCase(string& toConvert) {
 
 int main() {
     // Define the file path
-    string filePath = "C:/Users/gioan/source/repos/CoursePlanner/CoursePlanner/CoursePlanner/course_data.txt"; //  this can be changed to your file path
+    string filePath = "course_data.txt"; // this can be changed to your file path
 
     // Define a table to hold all the courses
     BinarySearchTree* courseList = new BinarySearchTree();

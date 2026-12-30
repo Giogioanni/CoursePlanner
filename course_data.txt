@@ -1,0 +1,9 @@
+MATH101,College Algebra
+CS101,Intro to Programming
+CS150,Discrete Math,MATH101
+CS201,Data Structures,CS101,CS150
+CS210,Databases,CS101
+CS250,Computer Systems,CS101
+CS301,Algorithms,CS201
+CS320,Operating Systems,CS201,CS250
+CS350,Machine Learning,CS301,MATH101
